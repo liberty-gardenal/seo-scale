@@ -1,0 +1,20 @@
+# segredos: nunca no git
+.env
+.env.*
+*token*.json
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+
+# saídas de auditoria de clientes: ficam na pasta do projeto, não aqui
+seo/
+medicoes/
+_backup-seo-*/
+
+# Python e sistema
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/

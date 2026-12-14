@@ -1,0 +1,33 @@
+# {{Nome da empresa}}
+
+> {{Uma frase com o que a empresa faz, para quem e onde. Exemplo: Clínica de fisioterapia em Campinas SP, atendimento de adultos e idosos.}}
+
+<!--
+  llms.txt  |  modelo opcional e INFORMATIVO. Coloque em https://exemplo.com.br/llms.txt
+  Honestidade: nao ha evidencia de que ChatGPT, Gemini, Claude ou Perplexity usem
+  este arquivo, e o Google disse que nao o usa para AI Overviews. Por isso ele
+  NAO entra na nota da sonda e nao deve ser vendido como entrega de GEO.
+  Se fizer: so fatos da entidade e de paginas que existem, sem URL inventada,
+  sem superlativo, sem promessa. Em site multi-tenant, um por dominio.
+  Mantenha igual ao que o site, o Perfil do Google e o schema dizem (NAP).
+  Apague este comentario antes de publicar.
+-->
+
+## Sobre
+- Nome: {{Nome da empresa}}
+- Fundação: {{ano}}
+- Atuação: {{cidade, estado ou região atendida}}
+- Contato: {{telefone com DDI}}, {{e-mail}}
+- Endereço: {{rua, número, cidade, UF, CEP}} (somente se houver atendimento ao público)
+
+## Serviços
+- [{{Serviço 1}}](https://exemplo.com.br/{{slug-servico-1}}/): {{o que é, em uma frase}}
+- [{{Serviço 2}}](https://exemplo.com.br/{{slug-servico-2}}/): {{o que é, em uma frase}}
+
+## Páginas principais
+- [Sobre](https://exemplo.com.br/sobre/): {{quem somos}}
+- [Contato](https://exemplo.com.br/contato/): {{como falar com a empresa}}
+- [Perguntas frequentes](https://exemplo.com.br/perguntas-frequentes/): {{respostas curtas}}
+
+## Opcional
+- [Blog](https://exemplo.com.br/blog/): {{guias e artigos}}

@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://{{dominio}}/{{caminho-do-servico}}/#pagina",
+      "url": "https://{{dominio}}/{{caminho-do-servico}}/",
+      "name": "{{Título da página do serviço}}",
+      "isPartOf": {
+        "@id": "https://{{dominio}}/#site"
+      },
+      "about": {
+        "@id": "https://{{dominio}}/{{caminho-do-servico}}/#servico"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://{{dominio}}/{{caminho-do-servico}}/#servico",
+      "name": "{{Nome do serviço}}",
+      "serviceType": "{{Tipo de serviço}}",
+      "description": "{{Descrição igual ao texto visível}}",
+      "url": "https://{{dominio}}/{{caminho-do-servico}}/",
+      "provider": {
+        "@id": "https://{{dominio}}/#empresa"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "{{Cidade atendida}}"
+        }
+      ]
+    }
+  ]
+}

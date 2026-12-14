@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://{{dominio}}/#site",
+      "url": "https://{{dominio}}/",
+      "name": "{{Nome do site}}",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://{{dominio}}/#empresa"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://{{dominio}}/{{caminho-da-pagina}}/#pagina",
+      "url": "https://{{dominio}}/{{caminho-da-pagina}}/",
+      "name": "{{Título da página}}",
+      "description": "{{Descrição da página}}",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://{{dominio}}/#site"
+      },
+      "about": {
+        "@id": "https://{{dominio}}/#empresa"
+      },
+      "datePublished": "{{AAAA-MM-DD}}",
+      "dateModified": "{{AAAA-MM-DD}}"
+    }
+  ]
+}

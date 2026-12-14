@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://{{dominio}}/blog/{{slug-do-post}}/#artigo",
+      "mainEntityOfPage": {
+        "@id": "https://{{dominio}}/blog/{{slug-do-post}}/#pagina"
+      },
+      "url": "https://{{dominio}}/blog/{{slug-do-post}}/",
+      "headline": "{{Título do post, até 110 caracteres}}",
+      "description": "{{Resumo do post}}",
+      "image": [
+        "{{URL da imagem principal}}"
+      ],
+      "datePublished": "{{AAAA-MM-DDThh:mm:ss-03:00}}",
+      "dateModified": "{{AAAA-MM-DDThh:mm:ss-03:00}}",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@id": "https://{{dominio}}/#empresa"
+      },
+      "publisher": {
+        "@id": "https://{{dominio}}/#empresa"
+      },
+      "isPartOf": {
+        "@id": "https://{{dominio}}/#site"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+# =====================================================================
+# robots.txt  |  modelo para exemplo.com.br
+# Coloque na raiz: https://exemplo.com.br/robots.txt (um por dominio).
+# Teste: curl -s https://exemplo.com.br/robots.txt
+# Verifique tambem se a CDN nao substituiu este arquivo pelo dela.
+#
+# Tres regras que valem sempre:
+# 1. robots.txt controla RASTREIO, nao indexacao. Para tirar pagina do
+#    indice use noindex (meta ou X-Robots-Tag) e deixe o robo rastrear.
+# 2. "noindex" dentro do robots.txt nao e suportado pelo Google.
+# 3. Nao bloqueie CSS, JS ou imagens: o Google precisa deles para renderizar.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# ROBO DE TREINO x ROBO DE BUSCA (o dono decide)
+# Robo de BUSCA e de ACESSO PELO USUARIO: le a pagina para citar e linkar
+# a marca na resposta da IA. Bloquear = a marca nao e citada.
+# Robo de TREINO: coleta conteudo para treinar modelos. Bloquear nao
+# afeta a busca do Google nem a citacao nas respostas, mas e decisao
+# de politica do conteudo (autoral, pago, sigiloso).
+#
+#   Busca / acesso do usuario: OAI-SearchBot, ChatGPT-User, Claude-SearchBot,
+#       Claude-User, PerplexityBot, Perplexity-User
+#   Treino: GPTBot, ClaudeBot (Anthropic documenta o ClaudeBot como coleta
+#       para treino; confira a documentacao atual), CCBot
+#   Controles (nao sao robos): Google-Extended (impede uso no Gemini e
+#       grounding; nao afeta a Busca) e Applebot-Extended (impede treino
+#       da Apple; nao afeta a Siri/Spotlight)
+#
+# Este modelo LIBERA todos por nome, porque "bot que nao entra nao cita".
+# Para bloquear so o treino, use o ultimo grupo (GPTBot, ClaudeBot,
+# Google-Extended, Applebot-Extended). Decida com o dono do conteudo.
+# Teste cada robo: curl -sI -A "<nome do robo>" https://exemplo.com.br/
+# (a CDN pode devolver 403 mesmo com o robots liberado).
+# ---------------------------------------------------------------------
+
+# ---------------------------------------------------------------------
+# GRUPO UNICO: busca, IAs de busca e todos os demais
+# Varias linhas User-agent seguidas formam UM grupo com as mesmas regras.
+# Por que: um robo com grupo proprio IGNORA o grupo "*". Se o Googlebot
+# tivesse um grupo so com "Allow: /", ele rastrearia a busca interna e o
+# carrinho. Aqui todos recebem as mesmas regras.
+# Bloqueia so o que nao deve ser rastreado: busca interna, carrinho, area
+# logada e parametros de filtro sem demanda. Por que: gastam rastreio e
+# geram URL sem valor. Em site pequeno, prefira canonical a bloquear filtro
+# (o Google nao le noindex ou canonical de URL bloqueada; ver indexacao.md).
+# ---------------------------------------------------------------------
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /busca/
+Disallow: /*?s=
+Disallow: /*?q=
+Disallow: /carrinho/
+Disallow: /checkout/
+Disallow: /minha-conta/
+Disallow: /login/
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /*?*ordem=
+Disallow: /*?*filtro=
+Disallow: /*?*sessionid=
+# Pagina de obrigado: NAO bloqueie. O Google precisa abrir a pagina para
+# ver o noindex; use noindex nela.
+
+# ---------------------------------------------------------------------
+# TREINO E CONTROLES DE USO (decisao do dono; aqui LIBERADOS)
+# Para bloquear so o treino, troque a regra deste grupo por "Disallow: /".
+# Registre a decisao e a data com o cliente.
+# ---------------------------------------------------------------------
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /busca/
+Disallow: /carrinho/
+Disallow: /checkout/
+Disallow: /minha-conta/
+Disallow: /login/
+Disallow: /wp-admin/
+
+# ---------------------------------------------------------------------
+# MAPA DO SITE (uma linha por sitemap, URL absoluta, host oficial)
+# ---------------------------------------------------------------------
+Sitemap: https://exemplo.com.br/sitemap.xml
+

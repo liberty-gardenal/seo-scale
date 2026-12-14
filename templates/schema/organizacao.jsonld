@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://{{dominio}}/#empresa",
+      "name": "{{Nome da empresa}}",
+      "alternateName": [
+        "{{Grafia alternativa 1}}",
+        "{{Grafia alternativa 2}}"
+      ],
+      "url": "https://{{dominio}}/",
+      "description": "{{Descrição curta, igual à do Perfil do Google}}",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://{{dominio}}/#logo",
+        "url": "{{URL do logo em PNG ou JPG}}",
+        "width": 512,
+        "height": 512
+      },
+      "image": "{{URL da imagem principal}}",
+      "email": "{{e-mail}}",
+      "telephone": "{{+55 DD 9XXXX-XXXX}}",
+      "foundingDate": "{{AAAA}}",
+      "founder": {
+        "@id": "https://{{dominio}}/#fundador"
+      },
+      "sameAs": [
+        "{{URL do perfil no Instagram}}",
+        "{{URL da página no LinkedIn}}",
+        "{{URL do Perfil da Empresa no Google}}"
+      ]
+    }
+  ]
+}

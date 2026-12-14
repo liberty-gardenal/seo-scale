@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://{{dominio}}/{{caminho-do-produto}}/#produto",
+      "name": "{{Nome do produto}}",
+      "description": "{{Descrição igual ao texto visível}}",
+      "image": [
+        "{{URL da imagem 1}}"
+      ],
+      "sku": "{{SKU}}",
+      "brand": {
+        "@type": "Brand",
+        "name": "{{Marca}}"
+      },
+      "url": "https://{{dominio}}/{{caminho-do-produto}}/",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://{{dominio}}/{{caminho-do-produto}}/",
+        "priceCurrency": "BRL",
+        "price": "{{0.00}}",
+        "priceValidUntil": "{{AAAA-MM-DD}}",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@id": "https://{{dominio}}/#empresa"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "{{0.00}}",
+            "currency": "BRL"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "BR"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 2,
+              "maxValue": 7,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "BR",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 7,
+          "returnMethod": "https://schema.org/ReturnByMail",
+          "returnFees": "https://schema.org/FreeReturn"
+        }
+      }
+    }
+  ]
+}

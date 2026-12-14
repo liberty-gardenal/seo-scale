@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://{{dominio}}/#fundador",
+      "name": "{{Nome completo}}",
+      "jobTitle": "{{Cargo ou profissão}}",
+      "description": "{{Bio curta, idêntica à usada nas redes}}",
+      "url": "https://{{dominio}}/{{slug-da-pagina-da-pessoa}}/",
+      "image": "{{URL da foto}}",
+      "worksFor": {
+        "@id": "https://{{dominio}}/#empresa"
+      },
+      "knowsAbout": [
+        "{{Assunto 1}}",
+        "{{Assunto 2}}"
+      ],
+      "sameAs": [
+        "{{URL do LinkedIn}}",
+        "{{URL do Instagram}}"
+      ]
+    }
+  ]
+}
