@@ -107,3 +107,7 @@ python3 -m unittest discover -s tests -t . -v
 ```
 
 Os testes sobem um servidor HTTP local com sites de exemplo e não dependem de internet.
+
+## Licença
+
+[MIT](LICENSE): use, modifique e distribua à vontade, inclusive em trabalho comercial, mantendo o aviso de copyright. O software vem sem garantia.
